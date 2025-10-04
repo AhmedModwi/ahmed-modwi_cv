@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Modwi Ibrahim - CV</title>
+    <!-- Use Inter font for better readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'glass-blue': 'rgba(59, 130, 246, 0.1)',
+                        'glow-blue': '#3b82f6',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @page {
+            size: A4;
+            margin: 20mm;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            -webkit-print-color-adjust: exact;
+        }
+        .cv-container {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            background-color: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .two-column-layout {
+            display: flex;
+            flex-direction: column;
+        }
+        @media (min-width: 768px) {
+            .two-column-layout {
+                flex-direction: row;
+            }
+        }
+        .page-break {
+            display: none;
+        }
+        @media print {
+            .page-break {
+                display: block;
+                page-break-before: always;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white print:bg-white">
+    <div class="cv-container p-6 sm:p-8">
+        <div class="two-column-layout">
+            <!-- Left Column -->
+            <div class="w-full md:w-1/3 p-6 sm:p-8 bg-glass-blue text-gray-800 flex flex-col justify-start print:bg-gray-100">
+                
+                <img src="https://i.postimg.cc/Gt53fc53/Gemini-Generated-Image-ronjcwronjcwronj.png" alt="Ahmed Modwi Ibrahim Profile Photo" class="w-40 h-40 rounded-full mx-auto mb-4 border-4 border-white shadow-lg object-cover">
+                
+                <div class="mb-6 text-center">
+                    <h1 class="text-3xl sm:text-4xl font-bold text-glow-blue leading-tight mb-1">Ahmed Modwi Ibrahim</h1>
+                    <p class="text-sm text-gray-600">Sales & Customer Experience Professional</p>
+                </div>
+                
+                <section class="mb-6 text-center border-b pb-4 border-gray-300">
+                    <div class="text-sm text-gray-700 leading-normal space-y-1 flex flex-col items-center">
+                        
+                        <!-- 1. Location -->
+                        <span class="whitespace-nowrap flex items-center space-x-1">
+                            <span class="text-glow-blue">📍</span> <span class="text-gray-800">Dubai, UAE</span>
+                        </span>
+
+                        <!-- 2. Phone -->
+                        <span class="whitespace-nowrap flex items-center space-x-1">
+                            <span class="text-glow-blue">📞</span> <a href="tel:+971501306311" class="hover:underline text-gray-800">+971 50 130 6311</a>
+                        </span>
+
+                        <!-- 3 & 4. Email split across two lines -->
+                        <span class="flex items-center space-x-1 text-center">
+                            <span class="text-glow-blue">✉️</span> 
+                            <a href="mailto:ahmedModwi@outlook.com" class="hover:underline text-gray-800 text-center">
+                                ahmedModwi<br>@outlook.com
+                            </a>
+                        </span>
+                    </div>
+                </section>
+                
+                <section class="mb-6">
+                    <h2 class="text-lg font-semibold uppercase tracking-wider text-glow-blue mb-2 border-b-2 border-glow-blue pb-1">Key Skills</h2>
+                    <ul class="list-none space-y-1 text-sm text-gray-700">
+                        <li>- Customer Engagement & Consultative Interaction</li>
+                        <li>- Brand Promotion & Visual Merchandising</li>
+                        <li>- Digital Marketing & Online Campaigns</li>
+                        <li>- Client Relationship Management</li>
+                        <li>- Problem Solving & Operational Coordination</li>
+                        <li>- Market Research & Field Data Collection</li>
+                        <li>- Communication & Service Excellence</li>
+                        <li>- Training & Mentoring</li>
+                        <li>- Inventory & Product Knowledge Management</li>
+                        <li>- VoIP & Service Management Systems</li>
+                    </ul>
+                </section>
+
+                <section class="mb-6">
+                    <h2 class="text-lg font-semibold uppercase tracking-wider text-glow-blue mb-2 border-b-2 border-glow-blue pb-1">Education</h2>
+                    <p class="text-sm font-medium text-gray-900">Bachelor of Civil Engineering</p>
+                    <p class="text-sm text-gray-700">University of Khartoum</p>
+                    <p class="text-xs text-gray-500 mt-1">Coursework included structural analysis, project management, and materials engineering.</p>
+                </section>
+                
+                <section class="mb-6">
+                    <h2 class="text-lg font-semibold uppercase tracking-wider text-glow-blue mb-2 border-b-2 border-glow-blue pb-1">Languages</h2>
+                    <ul class="list-none space-y-1 text-sm text-gray-700">
+                        <li>- Arabic — Native</li>
+                        <li>- English — Fluent</li>
+                    </ul>
+                </section>
+
+            </div>
+            
+            <!-- Right Column -->
+            <div class="w-full md:w-2/3 p-6 sm:p-8">
+                
+                <section class="mb-6">
+                    <h2 class="text-2xl font-semibold text-glow-blue mb-3 border-b-2 border-glow-blue pb-1">Professional Summary</h2>
+                    <p class="text-sm text-gray-700 leading-relaxed mb-4">
+                        Passionate and energetic sales and customer experience professional with hands-on experience in fashion retail, digital marketing, and client services. Skilled in building relationships, understanding client needs, and delivering solutions that enhance satisfaction and trust.
+                    </p>
+                    <p class="text-sm text-gray-700 leading-relaxed">
+                        Highly adaptable and able to thrive in dynamic, fast-paced environments, combining digital marketing knowledge, consultative engagement, and operational support.
+                    </p>
+                </section>
+
+                <section class="mb-6">
+                    <h2 class="text-2xl font-semibold text-glow-blue mb-3 border-b-2 border-glow-blue pb-1">Professional Experience</h2>
+                    
+                    <!-- 1. Customer Experience & Field Research Specialist (Newest) -->
+                    <div class="mb-6">
+                        <h3 class="text-lg font-medium text-gray-800">Customer Experience & Field Research Specialist</h3>
+                        <p class="text-sm text-gray-600 mb-2 flex justify-between">
+                            <span>UAE</span>
+                            <span>2023 – 2025</span>
+                        </p>
+                        <ul class="list-disc list-inside space-y-2 text-sm text-gray-700">
+                            <li>Conducted on-site research at various businesses, gathering insights on customer experience and service quality.</li>
+                            <li>Engaged with clients directly to collect feedback, answer inquiries, and provide guidance on company services.</li>
+                            <li>Managed VoIP and service management systems to coordinate communication efficiently.</li>
+                            <li>Compiled and reported findings to companies and government entities to support data-driven service improvements.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 2. Travel & Tourism Agency Assistant -->
+                    <div class="mb-6">
+                        <h3 class="text-lg font-medium text-gray-800">Travel & Tourism Agency Assistant</h3>
+                        <p class="text-sm text-gray-600 mb-2 flex justify-between">
+                            <span>Assari Travel & Tourism, Ethiopia</span>
+                            <span>2022 – 2023</span>
+                        </p>
+                        <ul class="list-disc list-inside space-y-2 text-sm text-gray-700">
+                            <li>Assisted clients with travel arrangements, bookings, and government documentation for visas.</li>
+                            <li>Managed client communication, follow-ups, and billing procedures.</li>
+                            <li>Developed consultative service and client relationship skills in a fast-paced environment.</li>
+                        </ul>
+                    </div>
+
+                    <!-- 3. Freelance Web Developer & Consultant -->
+                    <div class="mb-6">
+                        <h3 class="text-lg font-medium text-gray-800">Freelance Web Developer & Consultant</h3>
+                        <p class="text-sm text-gray-600 mb-2 flex justify-between">
+                            <span>Remote</span>
+                            <span>2021 – 2022</span>
+                        </p>
+                        <ul class="list-disc list-inside space-y-2 text-sm text-gray-700">
+                            <li>Delivered website projects for small businesses, including design, development, and deployment.</li>
+                            <li>Advised clients on digital presence, marketing strategies, and customer engagement improvements.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Page break for printing on two A4 pages -->
+                    <div class="page-break"></div>
+
+                    <!-- 4. Construction Operations Support -->
+                    <div class="mb-6">
+                        <h3 class="text-lg font-medium text-gray-800">Construction Operations Support</h3>
+                        <p class="text-sm text-gray-600 mb-2 flex justify-between">
+                            <span>Khartoum, Sudan</span>
+                            <span>2020</span>
+                        </p>
+                        <ul class="list-disc list-inside space-y-2 text-sm text-gray-700">
+                            <li>Assisted engineers and supervisors with daily site inspections and coordination of worker tasks.</li>
+                            <li>Maintained reports and documentation to track project progress and resources.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 5. Digital Marketing & Brand Promotion (Oldest) -->
+                    <div class="mb-6">
+                        <h3 class="text-lg font-medium text-gray-800">Digital Marketing & Brand Promotion (Freelance)</h3>
+                        <p class="text-sm text-gray-600 mb-2 flex justify-between">
+                            <span>Khartoum, Sudan</span>
+                            <span>2016 – 2020</span>
+                        </p>
+                        <ul class="list-disc list-inside space-y-2 text-sm text-gray-700">
+                            <li>Managed online campaigns and promotions for multiple local merchants selling premium sportswear and fashion brands (Adidas, Nike, Boss).</li>
+                            <li>Developed strategies to increase brand awareness and drive sales through social media and online channels.</li>
+                            <li>Conducted market research and competitor analysis to optimize promotional strategies.</li>
+                        </ul>
+                    </div>
+
+                </section>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
